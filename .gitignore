@@ -1,0 +1,40 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments, caches and build artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Runtime data: tasks, cookies, databases, generated transcripts and media
+data/
+tmp/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Local browser profile copies / test artifacts
+.tmp_cookie_profiles/
+tmp_*
+NUL
+
+# Vendor source checkouts and large third-party binaries
+vendor/
+
+# IDE / OS / agent-local configuration
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.claude/
