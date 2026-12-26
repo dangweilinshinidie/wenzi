@@ -3,5 +3,5 @@ uvicorn[standard]>=0.27,<1
 pydantic-settings>=2.2,<3
 python-dotenv>=1,<2
 yt-dlp>=2025.1.15
-funasr>=1.2,<2
+funasr[knf]>=1.2,<2
 torch>=2.0
